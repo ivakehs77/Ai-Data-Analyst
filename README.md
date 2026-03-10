@@ -72,6 +72,26 @@ streamlit run app.py
 - Which beverage contains a high amount of caffeine alongside more calories?
 - Which student performed best relative to lower study hours and attendance?
 
+## Screenshots
+
+Save your screenshots in an `assets/` folder using the filenames below.
+
+### Home Screen
+
+![Home Screen](assets/hero-ui.png)
+
+### Dataset Preview
+
+![Dataset Preview](assets/upload-preview.png)
+
+### Question Input
+
+![Question Input](assets/question-panel.png)
+
+### AI Answer
+
+![AI Answer](assets/answer-result.png)
+
 ## Notes
 
 - The app uses your Gemini API key, so any public deployment would use your quota.
